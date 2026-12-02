@@ -23,9 +23,10 @@ jobs:
           pip install --upgrade "pip<24.1" "setuptools<70.0.0" wheel packaging
           pip install buildozer==1.5.0 cython==0.29.33 virtualenv
 
-      - name: Accept Android SDK Licenses & Build APK
+      - name: Build APK
         run: |
-          yes | buildozer -v android debug
+          set -o pipefail
+          yes | buildozer -v android debug 2>&1 | tee build.log || (echo "=== ERROR ASLI ===" && grep -B 5 -A 25 -E "Command failed:|STDERR:|Error:|ERROR:|Exception:|Traceback" build.log | tail -n 45 && exit 1)
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
