@@ -17,7 +17,7 @@ source.include_exts = py,png,jpg,kv,atlas,json
 version = 0.1
 
 # Library Python yang wajib diinstal ke dalam APK
-requirements = python3==3.11.5,kivy==2.3.0,pyjnius
+requirements = python3==3.11.5,hostpython3==3.11.5,kivy==2.3.0,pyjnius
 
 # Orientasi layar fleksibel (all = otomatis mengikuti posisi HP, tablet, maupun laptop)
 orientation = portrait
