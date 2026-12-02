@@ -17,7 +17,7 @@ source.include_exts = py,png,jpg,kv,atlas,json
 version = 0.1
 
 # Library Python yang wajib diinstal ke dalam APK
-requirements = python3,kivy,pyjnius
+requirements = python3==3.11.5,kivy==2.3.0,pyjnius
 
 # Orientasi layar fleksibel (all = otomatis mengikuti posisi HP, tablet, maupun laptop)
 orientation = portrait
@@ -41,6 +41,7 @@ android.archs = arm64-v8a
 
 # Mengizinkan backup data aplikasi
 android.allow_backup = True
+p4a.branch = develop
 
 [buildozer]
 
