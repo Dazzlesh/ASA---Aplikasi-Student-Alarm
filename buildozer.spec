@@ -20,7 +20,7 @@ version = 0.1
 requirements = python3,kivy,pyjnius
 
 # Orientasi layar fleksibel (all = otomatis mengikuti posisi HP, tablet, maupun laptop)
-orientation = all
+orientation = sensor
 
 # Layar penuh (0 = tetap tampilkan jam & baterai di atas)
 fullscreen = 0
